@@ -1,0 +1,23 @@
+Deployer 0xf1ce7866c8f3c9755320f50474c41dc5e81c2ae0 balance 0.047903769431188472 OKB (testnet)
+MockTapeOutProcessor: 0x8abd7cd0fc516c5ba1984592cfd8eb08b28e56d4
+Circuit 1 withdraw_cap_le (PASS iff amount <= 500 units = 0.05 OKB), 38 NAND gates, tx 0x3eed8f2c465489876e9beb2665de7bd12bb75de9c09d84213e80c793c1b91eb2
+Circuit 2 cooldown_ge (PASS iff seconds >= 30), 40 NAND gates, tx 0x19eed0fab28d0de8a58be0e532f29d9f6fb4a2565e0ffa401b75d768ae0cce90
+GuardedVault: 0xa28cf8aae8d710a1c2b2877173c78568386ab051
+
+Demo: deposit 0.028742261658713083 OKB
+  deposit tx 0x070b3c70c0799ff5b5b5a3936ab033d669354714cd5e6aeadff4e218c11f83bf
+Demo: withdraw 0.014371130829356541 OKB (in policy)
+  preview bits: 0 (0 = allowed)
+  withdraw tx 0xb53c3ae9ec6c295b4374b253256e1bf269e26044b71d47d086fb2132dd60657b
+Demo: immediate second withdraw 0.00718556541467827 OKB (cooldown circuit must reject)
+  preview bits: 0 (2 = cooldown failed)
+  reverted as expected: CircuitGateRejectedError(2)
+Demo: over-cap preview 0.06 OKB (cap circuit must reject)
+  preview bits: 3 (1 = cap failed, 3 = both)
+Demo: waiting 31 s for the cooldown to expire...
+Demo: withdraw 0.014371130829356541 OKB again (in policy)
+  preview bits: 0 (0 = allowed)
+  withdraw tx 0xf6179b7ff8238ddba2709bf5fdf4f50d6fb6bf9384e3134451fc397aa6fecd47
+Final vault balance for deployer: 0.014371130829356542 OKB
+
+Wrote deployments.json

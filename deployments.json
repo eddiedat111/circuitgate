@@ -1,0 +1,15 @@
+{
+  "network": "X Layer testnet (1952)",
+  "processor": "0x8abd7cd0fc516c5ba1984592cfd8eb08b28e56d4",
+  "capCircuitId": 1,
+  "cooldownCircuitId": 2,
+  "vault": "0xa28cf8aae8d710a1c2b2877173c78568386ab051",
+  "deployer": "0xf1ce7866c8f3c9755320f50474c41dc5e81c2ae0",
+  "txs": {
+    "capTapeout": "0x3eed8f2c465489876e9beb2665de7bd12bb75de9c09d84213e80c793c1b91eb2",
+    "cooldownTapeout": "0x19eed0fab28d0de8a58be0e532f29d9f6fb4a2565e0ffa401b75d768ae0cce90",
+    "deposit": "0x070b3c70c0799ff5b5b5a3936ab033d669354714cd5e6aeadff4e218c11f83bf",
+    "withdraw1": "0xb53c3ae9ec6c295b4374b253256e1bf269e26044b71d47d086fb2132dd60657b",
+    "withdraw2": "0xf6179b7ff8238ddba2709bf5fdf4f50d6fb6bf9384e3134451fc397aa6fecd47"
+  }
+}

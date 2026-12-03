@@ -1,0 +1,62 @@
+{
+  "generatedAt": "2026-12-03T10:34:27.340Z",
+  "chain": "X Layer mainnet (196)",
+  "factory": "0x1f09daefa827f02cbb40967cc91b259763760761",
+  "factoryProcessorCount": 478,
+  "processor": "0xb57b56034e2dc25161e2512CfC40b24EA3bee1Fb",
+  "processorRegistered": true,
+  "circuits": [
+    {
+      "id": 1,
+      "nIn": 16,
+      "nOut": 1,
+      "nState": 0,
+      "gateCount": 38,
+      "netlistBytes": 266,
+      "localInputsSimulated": 65536,
+      "exhaustive": true,
+      "onchainInputsChecked": 63,
+      "mismatches": 0,
+      "inferredPolicy": "PASS iff x <= 2000"
+    },
+    {
+      "id": 2,
+      "nIn": 16,
+      "nOut": 1,
+      "nState": 0,
+      "gateCount": 41,
+      "netlistBytes": 287,
+      "localInputsSimulated": 65536,
+      "exhaustive": true,
+      "onchainInputsChecked": 63,
+      "mismatches": 0,
+      "inferredPolicy": "PASS iff x <= 200"
+    },
+    {
+      "id": 3,
+      "nIn": 16,
+      "nOut": 1,
+      "nState": 0,
+      "gateCount": 37,
+      "netlistBytes": 259,
+      "localInputsSimulated": 65536,
+      "exhaustive": true,
+      "onchainInputsChecked": 63,
+      "mismatches": 0,
+      "inferredPolicy": "PASS iff x <= 2500"
+    },
+    {
+      "id": 4,
+      "nIn": 16,
+      "nOut": 1,
+      "nState": 0,
+      "gateCount": 42,
+      "netlistBytes": 294,
+      "localInputsSimulated": 65536,
+      "exhaustive": true,
+      "onchainInputsChecked": 63,
+      "mismatches": 0,
+      "inferredPolicy": "PASS iff x >= 10"
+    }
+  ]
+}
